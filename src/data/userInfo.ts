@@ -120,9 +120,13 @@ export const userInfo: UserInfo = {
         "Supports Arabic (RTL) & English (LTR)"
       ],
       screenshots: [
-        `${import.meta.env.BASE_URL}images/sajilha/all.png`,
-        `${import.meta.env.BASE_URL}images/sajilha/1.png`,
-        `${import.meta.env.BASE_URL}images/sajilha/2.png`,
+        `${import.meta.env.BASE_URL}images/sajilha/all.jpg`,
+        `${import.meta.env.BASE_URL}images/sajilha/1.jpg`,
+        `${import.meta.env.BASE_URL}images/sajilha/2.jpg`,
+                `${import.meta.env.BASE_URL}images/sajilha/3.jpg`,
+
+                        `${import.meta.env.BASE_URL}images/sajilha/4.jpg`,
+
       ],
       imageUrl: `${import.meta.env.BASE_URL}images/sajilha/all.png`,
       liveUrl: "https://sajilha-landing-page-8f577e8d9a56.hosted.ghaymah.systems"
